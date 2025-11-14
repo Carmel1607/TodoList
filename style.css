@@ -1,0 +1,89 @@
+*{
+    padding: 0;
+    margin: 0;
+    box-sizing: border-box;
+}
+
+@font-face {
+    font-family: 'Basis Grotesque PRO';
+    src: url(
+        fonts/BasisGrotesqueArabicPro-Medium.ttf 
+        );
+}
+
+body{
+    font-family: 'Basis Grotesque PRO';
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    background-color: antiquewhite;
+}
+
+.container{
+    padding: 12px;
+    display: flex;
+    flex-direction: column;
+    justify-content: center;
+    width: 20em;
+    gap: 20px;
+    background-color: #fff;
+    border-radius: 8px;
+}
+
+.research{
+    width: 100%;
+    
+    display: flex;
+    justify-content: space-between;
+    position: relative;
+}
+
+#text{
+    width: 100%;
+    padding: 8px;
+    border: none;
+    background-color: rgb(240, 239, 239);
+    border-radius: 20px;
+
+}
+
+.research  button {
+    border: none;
+    padding: 8px 16px;
+    border-radius: 20px;
+    position: absolute;
+    right: 0;
+    background-color: rgba(253, 84, 0, 0.938);
+    color: #fff;
+    font-weight: 100;
+}
+
+
+.taskList{
+    display: flex;
+    flex-direction: column;
+    gap: 4px;
+}
+
+.barrer{
+    text-decoration: line-through;
+    color: red;
+}
+
+.task-item{
+    display: flex;
+    justify-content: space-between;
+    padding: 8px;
+    align-items: center;
+}
+
+.task{
+    display: flex;
+    gap: 4px;
+    align-items: center;
+}
+
+.bouton{
+    cursor: pointer;
+}
